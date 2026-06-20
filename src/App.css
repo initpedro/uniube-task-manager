@@ -1,0 +1,255 @@
+.pagina {
+  width: 100%;
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 64px 24px;
+}
+
+.cabecalho {
+  margin-bottom: 40px;
+}
+
+h1 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  color: #111827;
+}
+
+.filtros {
+  display: flex;
+  gap: 4px;
+  border-bottom: 1px solid #e5e7eb;
+  margin-bottom: 28px;
+}
+
+.botao-filtro {
+  border: none;
+  background: transparent;
+  padding: 10px 2px;
+  margin-right: 20px;
+  font-size: 0.95rem;
+  color: #9ca3af;
+  cursor: pointer;
+  border-bottom: 2px solid transparent;
+  margin-bottom: -1px;
+}
+
+.botao-filtro:hover {
+  color: #4b5563;
+}
+
+.botao-filtro.ativo {
+  color: #111827;
+  border-bottom-color: #111827;
+}
+
+.formulario {
+  margin-bottom: 32px;
+}
+
+.campo-texto {
+  width: 100%;
+  padding: 14px 0;
+  border: none;
+  border-bottom: 1px solid #d1d5db;
+  font-size: 1.05rem;
+  background: transparent;
+  color: #111827;
+}
+
+.campo-texto::placeholder {
+  color: #9ca3af;
+}
+
+.campo-texto:focus {
+  outline: none;
+  border-bottom-color: #111827;
+}
+
+.acoes-formulario {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 16px;
+}
+
+.botao-adicionar {
+  padding: 9px 18px;
+  border: none;
+  border-radius: 6px;
+  background-color: #111827;
+  color: #ffffff;
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+
+.botao-adicionar:hover {
+  background-color: #000000;
+}
+
+.botao-adicionar:disabled {
+  background-color: #e5e7eb;
+  color: #9ca3af;
+  cursor: not-allowed;
+}
+
+.lista-tarefas {
+  list-style: none;
+}
+
+.tarefa {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 14px 0;
+  border-bottom: 1px solid #f3f4f6;
+}
+
+.tarefa .acoes-tarefa {
+  opacity: 0;
+  transition: opacity 0.15s ease;
+}
+
+.tarefa:hover .acoes-tarefa {
+  opacity: 1;
+}
+
+.tarefa-label {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  cursor: pointer;
+  flex: 1;
+  font-size: 1rem;
+}
+
+.checkbox-real {
+  position: absolute;
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.checkbox-visual {
+  flex-shrink: 0;
+  width: 20px;
+  height: 20px;
+  border: 1.5px solid #d1d5db;
+  border-radius: 6px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.15s ease;
+}
+
+.checkbox-visual::after {
+  content: "";
+  width: 5px;
+  height: 9px;
+  border: solid #ffffff;
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg) scale(0);
+  margin-top: -2px;
+  transition: transform 0.15s ease;
+}
+
+.tarefa-label:hover .checkbox-visual {
+  border-color: #111827;
+}
+
+.tarefa.concluida .checkbox-visual {
+  background-color: #111827;
+  border-color: #111827;
+}
+
+.tarefa.concluida .checkbox-visual::after {
+  transform: rotate(45deg) scale(1);
+}
+
+.tarefa.concluida .titulo-tarefa {
+  text-decoration: line-through;
+  color: #9ca3af;
+}
+
+.acoes-tarefa {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.botao-icone {
+  border: none;
+  background: transparent;
+  color: #9ca3af;
+  font-size: 1rem;
+  line-height: 1;
+  cursor: pointer;
+  padding: 6px;
+  border-radius: 6px;
+}
+
+.botao-icone:hover {
+  background-color: #f3f4f6;
+  color: #111827;
+}
+
+.botao-texto {
+  border: none;
+  background: transparent;
+  font-size: 0.85rem;
+  cursor: pointer;
+  padding: 6px 8px;
+  border-radius: 6px;
+  color: #111827;
+}
+
+.botao-texto:hover {
+  background-color: #f3f4f6;
+}
+
+.botao-texto.sutil {
+  color: #9ca3af;
+}
+
+.botao-texto.perigo {
+  color: #ef4444;
+}
+
+.aviso-remocao {
+  font-size: 0.85rem;
+  color: #6b7280;
+}
+
+.tarefa.editando .acoes-tarefa {
+  opacity: 1;
+}
+
+.campo-edicao {
+  flex: 1;
+  padding: 8px 0;
+  border: none;
+  border-bottom: 1px solid #111827;
+  font-size: 1rem;
+  background: transparent;
+  color: #111827;
+}
+
+.campo-edicao:focus {
+  outline: none;
+}
+
+.lista-vazia {
+  color: #9ca3af;
+  padding: 24px 0;
+  font-size: 0.95rem;
+}
+
+.rodape {
+  margin-top: 48px;
+  padding-top: 20px;
+  border-top: 1px solid #f3f4f6;
+  text-align: center;
+  font-size: 0.85rem;
+  color: #9ca3af;
+}
